@@ -1,16 +1,15 @@
 import cors from 'cors';
 import express from 'express';
 import helmet from 'helmet';
+import { env } from './config/env.js';
 import healthRoutes from './routes/health.routes.js';
 
 const app = express();
 
-const clientOrigin = process.env.CLIENT_ORIGIN || 'http://localhost:5173';
-
 app.use(helmet());
 app.use(
   cors({
-    origin: clientOrigin,
+    origin: env.CLIENT_ORIGIN,
     credentials: true,
   }),
 );

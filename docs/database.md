@@ -123,6 +123,7 @@ Stores academic note metadata and Cloudinary asset references.
 | `subject` | `ObjectId` | Ref `'Subject'`, required | Parent subject |
 | `uploadedBy` | `ObjectId` | Ref `'User'`, required | Teacher who uploaded |
 | `unit` | `Number` | Required, min 1, max 12 | Unit number (e.g. `1` = Unit 1) |
+| `topic` | `String` | Optional, trim, max 150 | Optional sub-topic label |
 | `fileUrl` | `String` | Required | Cloudinary `secure_url` |
 | `cloudinaryPublicId` | `String` | Required | Used for deletion/replacement |
 | `cloudinaryResourceType` | `String` | Enum `['raw', 'image', 'auto']`, default `'raw'` | Needed by Cloudinary `destroy()` |
@@ -137,7 +138,7 @@ Stores academic note metadata and Cloudinary asset references.
 **Indexes**:
 - `{ subject: 1, unit: 1, createdAt: -1 }`
 - `{ uploadedBy: 1, createdAt: -1 }`
-- `{ title: 'text', description: 'text' }`
+- `{ title: 'text', description: 'text', topic: 'text' }`
 
 ---
 

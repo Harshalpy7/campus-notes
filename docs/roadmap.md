@@ -13,9 +13,9 @@
 - [ ] **Task 1.4**: Implement shared infrastructure: backend `ApiError`, `ApiResponse`, `asyncHandler`, centralized `errorHandler`, and frontend Axios client (`client/src/lib/api.js`) + toast provider
 
 ## Phase 2: Database and Configuration (4 Tasks)
-- [ ] **Task 2.1**: Implement backend environment validator (`server/src/config/env.js`), MongoDB Atlas connection (`config/db.js`), `helmet`, and strict `cors` configuration
-- [ ] **Task 2.2**: Implement Mongoose models `User` and `Subject` with schema validations and indexes
-- [ ] **Task 2.3**: Implement Mongoose models `TeacherSubject`, `StudentSubject`, `Note`, and `Notification` with compound unique indexes and schema unit tests
+- [x] **Task 2.1**: Implement backend environment validator (`server/src/config/env.js`), MongoDB Atlas connection (`config/db.js`), `helmet`, and strict `cors` configuration
+- [x] **Task 2.2**: Implement Mongoose models `User` and `Subject` with schema validations and indexes
+- [x] **Task 2.3**: Implement Mongoose models `TeacherSubject`, `StudentSubject`, `Note`, and `Notification` with compound unique indexes and schema unit tests
 - [ ] **Task 2.4**: Create idempotent seed script (`server/src/utils/seed.js`) for initial Admin and development sample teachers/students/subjects
 
 ## Phase 3: Authentication and Authorization (5 Tasks)
